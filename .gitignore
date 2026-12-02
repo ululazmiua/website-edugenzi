@@ -1,0 +1,18 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Golang (Backend)
+*.exe
+*.test
+*.out
+/backend/bin/
+/backend/tmp/
+/backend/main
+
+# React JS (Frontend)
+node_modules/
+dist/
+build/
+.vite/
