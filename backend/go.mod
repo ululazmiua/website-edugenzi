@@ -1,0 +1,3 @@
+module GO-BACKEND-EDUGENZI
+
+go 1.25.5
